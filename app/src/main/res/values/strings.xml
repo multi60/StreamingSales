@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Streaming Sales</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="clientes">Clientes</string>
+    <string name="categorias">Categorías</string>
+    <string name="ventas">Ventas</string>
+    <string name="informes">Informes</string>
+    <string name="configuracion">Configuración</string>
+    <string name="buscar">Buscar</string>
+    <string name="agregar">Agregar</string>
+    <string name="editar">Editar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="total_clientes">Total Clientes</string>
+    <string name="total_ventas">Total Ventas</string>
+    <string name="total_ingresos">Total Ingresos</string>
+    <string name="total_ganancias">Total Ganancias</string>
+    <string name="cuentas_activas">Cuentas Activas</string>
+    <string name="vencimientos_proximos">Próximos Vencimientos</string>
+</resources>
